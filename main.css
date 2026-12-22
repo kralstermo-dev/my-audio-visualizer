@@ -1,0 +1,68 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px;
+    background: linear-gradient(160deg, #fff1b8, #d5f5e0 50%, #c9e8ff);
+    color: black;
+    font-family: sans-serif;
+}
+
+canvas {
+    flex: 1 1 0;
+    min-height: 0;
+    width: 100%;
+}
+
+.player {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+    padding: 14px;
+    background: #647480;
+    color: white;
+    border-radius: 4px;
+}
+
+button, .pick {
+    font: inherit;
+    font-weight: 700;
+    border: 0;
+    border-radius: 4px;
+    padding: 10px 18px;
+    cursor: pointer;
+}
+
+button {
+    background: #ffd43b;
+    color: black;
+    min-width: 90px;
+}
+
+.pick {
+    background: white;
+    color: black;
+}
+
+.pick input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+}
+
+#timeInput {
+    flex: 1;
+    min-width: 160px;
+    accent-color: #ffd43b;
+}
+
+button:focus-visible, .pick:focus-within {
+    outline: 3px solid #1c7ed6;
+}
